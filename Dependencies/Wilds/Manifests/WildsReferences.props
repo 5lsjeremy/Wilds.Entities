@@ -1,0 +1,8 @@
+<Project>
+  <ItemGroup>
+    <Reference Include="QSL">
+      <HintPath>..\Dependencies\Wilds\Assemblies\QSL.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

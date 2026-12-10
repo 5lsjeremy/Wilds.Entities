@@ -1,0 +1,11 @@
+{
+    "schemaVersion":  1,
+    "name":  "Wilds.Entities",
+    "namespace":  "Wilds.Entities",
+    "profile":  "wilds-product",
+    "description":  "Standalone engine-independent entity and content derivation product.",
+    "generatedAt":  "2026-12-10T13:22:48.1547243-05:00",
+    "request":  "C:\\Users\\jmatt\\source\\products\\scaffolds\\requests\\wildsentities.create.json",
+    "requestSHA256":  "04B43476E2ADF484AD37E59A36C815660195423575FCA3B3FD93DCA285DD3FEF",
+    "wildsDependencyCount":  1
+}
