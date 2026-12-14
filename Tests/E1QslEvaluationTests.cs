@@ -13,6 +13,7 @@ using Xunit.Abstractions;
 
 namespace Wilds.Entities.Tests
 {
+    [Collection(EntitiesQslIntegrationTestCollection.Name)]
     public sealed class E1QslEvaluationTests
     {
         private readonly ITestOutputHelper _output;
