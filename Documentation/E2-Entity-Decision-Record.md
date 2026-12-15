@@ -96,3 +96,18 @@ A runtime entity therefore allows calculated properties that did not exist on
 the original static type to travel as first-class runtime values without
 creating a replacement representation type or rebuilding the underlying
 consumer object.
+
+
+## Certified E2 RuntimeEntity Gateway
+
+**Status:** Certified, December 14, 2026.
+
+Wilds.Entities E2 certifies preservation of the exact mapped subject, native consumer state, QSL-derived runtime vocabulary, and attributable decisions without expanding the static consumer schema or resolving entity identity.
+
+The producer certification passed 27/27 regression tests and 5/5 RuntimeEntity gateway tests.
+
+**Knowledge record:** `wilds-entities-e2-runtime-entity-transport`
+
+**Producer checkpoint:** `5c3b21f46b5b55b44ccdaa089fe628bf578e24c5`
+
+**Evidence:** `C:\Users\jmatt\source\products\audits\wildsentities\WildsEntities-E2-COMBINED-CERTIFICATION-20261214-163508.txt`
